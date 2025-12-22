@@ -1,0 +1,33 @@
+{
+  "name" : "jpfhir.jp.core",
+  "version" : "1.2.0",
+  "tools-version" : 3,
+  "type" : "IG",
+  "date" : "20251128050848",
+  "license" : "CC0-1.0",
+  "canonical" : "http://jpfhir.jp/fhir/core",
+  "notForPublication" : true,
+  "url" : "file:///home/runner/work/jp-core-v1x/jp-core-v1x/output",
+  "title" : "HL7 FHIR JP Core ImplementationGuide",
+  "description" : "日本医療情報学会 FHIR 国内実装基盤研究会で作成した日本国内におけるベースとなるJP Core実装ガイドのドラフトVer.1.2.0 です。 (built Fri, Nov 28, 2025 05:08+0000+00:00)",
+  "fhirVersions" : ["4.0.1"],
+  "dependencies" : {
+    "hl7.fhir.r4.core" : "4.0.1",
+    "hl7.terminology.r4" : "7.0.0",
+    "hl7.fhir.uv.extensions.r4" : "5.2.0",
+    "jpfhir-terminology.r4" : "1.4.0"
+  },
+  "author" : "FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI)",
+  "maintainers" : [
+    {
+      "name" : "FHIR Japanese implementation research working group in Japan Association of Medical Informatics (JAMI)",
+      "email" : "office@hlfhir.jp",
+      "url" : "http://jpfhir.jp"
+    }
+  ],
+  "directories" : {
+    "lib" : "package",
+    "example" : "example"
+  },
+  "jurisdiction" : "urn:iso:std:iso:3166#JP"
+}

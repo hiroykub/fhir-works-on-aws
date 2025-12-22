@@ -1,0 +1,97 @@
+{
+  "resourceType": "Bundle",
+  "id": "jp-core-profiles",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "StructureDefinition",
+        "id": "jp-patient",
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Patient",
+        "version": "1.2.0",
+        "name": "JP_Patient",
+        "title": "JP Core Patient Profile",
+        "status": "active",
+        "description": "このプロファイルはPatientリソースに対して、患者のデータを送受信するための基礎となる制約と拡張を定めたものである。",
+        "fhirVersion": "4.0.1",
+        "kind": "resource",
+        "abstract": false,
+        "type": "Patient",
+        "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Patient",
+        "derivation": "constraint"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "StructureDefinition",
+        "id": "jp-organization",
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Organization",
+        "version": "1.2.0",
+        "name": "JP_Organization",
+        "title": "JP Core Organization Profile",
+        "status": "active",
+        "description": "このプロファイルはOrganizationリソースに対して、組織情報のデータを送受信するための基礎となる制約と拡張を定めたものである。",
+        "fhirVersion": "4.0.1",
+        "kind": "resource",
+        "abstract": false,
+        "type": "Organization",
+        "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Organization",
+        "derivation": "constraint"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "StructureDefinition",
+        "id": "jp-practitioner",
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Practitioner",
+        "version": "1.2.0",
+        "name": "JP_Practitioner",
+        "title": "JP Core Practitioner Profile",
+        "status": "active",
+        "description": "このプロファイルはPractitionerリソースに対して、医療従事者のデータを送受信するための基礎となる制約と拡張を定めたものである。",
+        "fhirVersion": "4.0.1",
+        "kind": "resource",
+        "abstract": false,
+        "type": "Practitioner",
+        "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Practitioner",
+        "derivation": "constraint"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "StructureDefinition",
+        "id": "jp-medication",
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Medication",
+        "version": "1.2.0",
+        "name": "JP_Medication",
+        "title": "JP Core Medication Profile",
+        "status": "active",
+        "description": "このプロファイルはMedicationリソースに対して、主に薬剤データを送受信するための基礎となる制約と拡張を定めたものである。",
+        "fhirVersion": "4.0.1",
+        "kind": "resource",
+        "abstract": false,
+        "type": "Medication",
+        "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Medication",
+        "derivation": "constraint"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "StructureDefinition",
+        "id": "jp-medicationrequest",
+        "url": "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRequest",
+        "version": "1.2.0",
+        "name": "JP_MedicationRequest",
+        "title": "JP Core MedicationRequest Profile",
+        "status": "active",
+        "description": "このプロファイルはMedicationRequestリソースに対して、内服・外用薬剤処方のデータを送受信するための基礎となる制約と拡張を定めたものである。",
+        "fhirVersion": "4.0.1",
+        "kind": "resource",
+        "abstract": false,
+        "type": "MedicationRequest",
+        "baseDefinition": "http://hl7.org/fhir/StructureDefinition/MedicationRequest",
+        "derivation": "constraint"
+      }
+    }
+  ]
+}

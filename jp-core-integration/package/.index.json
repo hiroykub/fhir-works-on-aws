@@ -1,0 +1,1777 @@
+{
+  "index-version" : 2,
+  "files" : [
+    {
+      "filename" : "ImplementationGuide-jpfhir.jp.core.json",
+      "resourceType" : "ImplementationGuide",
+      "id" : "jpfhir.jp.core",
+      "url" : "http://jpfhir.jp/fhir/core/ImplementationGuide/jpfhir.jp.core",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "CapabilityStatement-jp-client-capabilitystatement.json",
+      "resourceType" : "CapabilityStatement",
+      "id" : "jp-client-capabilitystatement",
+      "url" : "http://jpfhir.jp/fhir/core/CapabilityStatement/JP_Client_CapabilityStatement",
+      "version" : "1.2.0",
+      "kind" : "requirements"
+    },
+    {
+      "filename" : "CapabilityStatement-jp-server-capabilitystatement.json",
+      "resourceType" : "CapabilityStatement",
+      "id" : "jp-server-capabilitystatement",
+      "url" : "http://jpfhir.jp/fhir/core/CapabilityStatement/JP_Server_CapabilityStatement",
+      "version" : "1.2.0",
+      "kind" : "requirements"
+    },
+    {
+      "filename" : "CodeSystem-jp-condition-disease-outcome-hl70241-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-condition-disease-outcome-hl70241-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/HL70241",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-condition-disease-outcome-receipt-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-condition-disease-outcome-receipt-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ConditionDiseaseOutcomeReceipt_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-bodysite-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-bodysite-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalBodySite_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-bodysitestatus-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-bodysitestatus-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalBodySiteStatus_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-fundamentalstatus-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-fundamentalstatus-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalFundamentalStatus_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-missingteeth-observation-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-missingteeth-observation-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalMissingTeethObservation_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-presentteeth-observation-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-presentteeth-observation-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalPresentTeethObservation_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-rootbodystructure-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-rootbodystructure-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalRootBodyStructure_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-simple-missingteeth-observation-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-simple-missingteeth-observation-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalSimpleMissingTeethObservation_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-simple-presentteeth-observation-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-simple-presentteeth-observation-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalSimplePresentTeethObservation_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-dental-surfacebodystructure-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-dental-surfacebodystructure-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalSurfaceBodyStructure_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-observation-bodymeasurement-code-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-observation-bodymeasurement-code-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationBodyMeasurementCode_CS",
+      "version" : "1.2.0",
+      "valueSet" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationBodyMeasurementCode_VS",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-observation-dental-category-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-observation-dental-category-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationDentalCategory_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-observation-electrocardiogram-duration-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-observation-electrocardiogram-duration-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationElectrocardiogramDuration_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-observation-electrocardiogram-extracategory-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-observation-electrocardiogram-extracategory-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationElectrocardiogramExtraCategory_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-observation-electrocardiogram-stresstype-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-observation-electrocardiogram-stresstype-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationElectrocardiogramStressType_CS",
+      "version" : "1.2.0",
+      "content" : "complete"
+    },
+    {
+      "filename" : "CodeSystem-jp-undefined-cs.json",
+      "resourceType" : "CodeSystem",
+      "id" : "jp-undefined-cs",
+      "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_Undefined_CS",
+      "version" : "1.2.0",
+      "content" : "fragment"
+    },
+    {
+      "filename" : "NamingSystem-jp-IdSystem-prescriptionDocumentID-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-IdSystem-prescriptionDocumentID-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-clins-bundle-identifier.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-clins-bundle-identifier",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-core-resourceInstance-identifier.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-core-resourceInstance-identifier",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-department-ssmix-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-department-ssmix-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-endoscopyterminology-codes-jed-ns.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-endoscopyterminology-codes-jed-ns",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-example-local-identifiersystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-example-local-identifiersystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-insurance-memberID-identifier.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-insurance-memberID-identifier",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-insured-person-number-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-insured-person-number-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-insured-person-symbol-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-insured-person-symbol-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-insuredpersoncategory-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-insuredpersoncategory-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-insurer-identifier.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-insurer-identifier",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-insurer-number-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-insurer-number-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-local-identifier-11311234567.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-local-identifier-11311234567",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-local-patient-identifier-root.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-local-patient-identifier-root",
+      "kind" : "root"
+    },
+    {
+      "filename" : "NamingSystem-jp-medical-institution-identifier.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medical-institution-identifier",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-medical-organizationid-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medical-organizationid-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-medical-registration-number-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medical-registration-number-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicalfeescoretype-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicalfeescoretype-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medication-rpgroup-number-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medication-rpgroup-number-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-medication-rpgruop-index-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medication-rpgruop-index-namingsystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationbodysitejamiexternal-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationbodysitejamiexternal-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationcodecommon-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationcodecommon-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationcodeyj-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationcodeyj-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationingredientstrengthstrengthtype-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationingredientstrengthstrengthtype-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationmethodjamibasicusage-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationmethodjamibasicusage-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationmethodjamidetailusage-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationmethodjamidetailusage-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationroute-hl7-0162-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationroute-hl7-0162-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationsubstitutionnotallowedreason-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationsubstitutionnotallowedreason-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationunitmerit9-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationunitmerit9-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationusagejami-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationusagejami-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medicationusagejamiadditional-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medicationusagejamiadditional-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-master-disease-excode-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-master-disease-excode-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-master-disease-keynumber-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-master-disease-keynumber-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-master-disease-modExCode-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-master-disease-modExCode-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-master-disease-modkeynumber-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-master-disease-modkeynumber-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-master-nursingobservationkeycode-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-master-nursingobservationkeycode-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-medicationcodehot13-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-medicationcodehot13-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-medicationcodehot7-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-medicationcodehot7-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-medicationcodehot9-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-medicationcodehot9-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-medis-observation-jlac10-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-medis-observation-jlac10-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-microbiology-antimicrobialdrug-ns.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-microbiology-antimicrobialdrug-ns",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-microbiology-infectious-agent-ns.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-microbiology-infectious-agent-ns",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-prefecture-IdSystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-prefecture-IdSystem",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "NamingSystem-jp-prefecturenumber-namingsystem.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-prefecturenumber-namingsystem",
+      "kind" : "codesystem"
+    },
+    {
+      "filename" : "NamingSystem-jp-specimen.json",
+      "resourceType" : "NamingSystem",
+      "id" : "jp-specimen",
+      "kind" : "identifier"
+    },
+    {
+      "filename" : "SearchParameter-jp-coverage-insuredpersonnumber-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-coverage-insuredpersonnumber-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Coverage_InsuredPersonNumber_SP",
+      "version" : "1.2.0",
+      "type" : "string"
+    },
+    {
+      "filename" : "SearchParameter-jp-coverage-insuredpersonsubnumber-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-coverage-insuredpersonsubnumber-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Coverage_InsuredPersonSubNumber_SP",
+      "version" : "1.2.0",
+      "type" : "string"
+    },
+    {
+      "filename" : "SearchParameter-jp-coverage-insuredpersonsymbol-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-coverage-insuredpersonsymbol-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Coverage_InsuredPersonSymbol_SP",
+      "version" : "1.2.0",
+      "type" : "string"
+    },
+    {
+      "filename" : "SearchParameter-jp-medicationrequest-start-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-medicationrequest-start-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_MedicationRequest_Start_SP",
+      "version" : "1.2.0",
+      "type" : "date"
+    },
+    {
+      "filename" : "SearchParameter-jp-organization-insuranceorganizationcategory-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-organization-insuranceorganizationcategory-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Organization_InsuranceOrganizationCategory_SP",
+      "version" : "1.2.0",
+      "type" : "token"
+    },
+    {
+      "filename" : "SearchParameter-jp-organization-insuranceorganizationno-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-organization-insuranceorganizationno-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Organization_InsuranceOrganizationNo_SP",
+      "version" : "1.2.0",
+      "type" : "token"
+    },
+    {
+      "filename" : "SearchParameter-jp-organization-prefectureno-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-organization-prefectureno-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Organization_PrefectureNo_SP",
+      "version" : "1.2.0",
+      "type" : "token"
+    },
+    {
+      "filename" : "SearchParameter-jp-patient-kanasort-sp.json",
+      "resourceType" : "SearchParameter",
+      "id" : "jp-patient-kanasort-sp",
+      "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Patient_KanaSort_SP",
+      "version" : "1.2.0",
+      "type" : "string"
+    },
+    {
+      "filename" : "StructureDefinition-jp-allergyintolerance.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-allergyintolerance",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_AllergyIntolerance",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "AllergyIntolerance",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-binary.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-binary",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Binary",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Binary",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-careplan.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-careplan",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_CarePlan",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "CarePlan",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-condition-diagnosis.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-condition-diagnosis",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Condition_Diagnosis",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Condition",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-condition-disease-outcome.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-condition-disease-outcome",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Condition_DiseaseOutcome",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-condition-disease-postfix-modifier.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-condition-disease-postfix-modifier",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Condition_DiseasePostfixModifier",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-condition-disease-prefix-modifier.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-condition-disease-prefix-modifier",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Condition_DiseasePrefixModifier",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-condition.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-condition",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Condition",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Condition",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-consent.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-consent",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Consent",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Consent",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-coverage-insuredpersonnumber.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-coverage-insuredpersonnumber",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Coverage_InsuredPersonNumber",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-coverage-insuredpersonsubnumber.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-coverage-insuredpersonsubnumber",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Coverage_InsuredPersonSubNumber",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-coverage-insuredpersonsymbol.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-coverage-insuredpersonsymbol",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Coverage_InsuredPersonSymbol",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-coverage.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-coverage",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Coverage",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Coverage",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-device.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-device",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Device",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Device",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-diagnosticreport-common.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-diagnosticreport-common",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Common",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DiagnosticReport",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-diagnosticreport-dentaloral.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-diagnosticreport-dentaloral",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_DentalOral",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DiagnosticReport",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-diagnosticreport-endoscopy.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-diagnosticreport-endoscopy",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Endoscopy",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DiagnosticReport",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-diagnosticreport-labresult.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-diagnosticreport-labresult",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_LabResult",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DiagnosticReport",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-diagnosticreport-microbiology.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-diagnosticreport-microbiology",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Microbiology",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DiagnosticReport",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-diagnosticreport-radiology.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-diagnosticreport-radiology",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Radiology",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DiagnosticReport",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-documentreference.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-documentreference",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DocumentReference",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "DocumentReference",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-encounter.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-encounter",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Encounter",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Encounter",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-familymemberhistory.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-familymemberhistory",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_FamilyMemberHistory",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "FamilyMemberHistory",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-humanname.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-humanname",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_HumanName",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "HumanName",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-imagingstudy-endoscopy.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-imagingstudy-endoscopy",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ImagingStudy_Endoscopy",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "ImagingStudy",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-imagingstudy-radiology.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-imagingstudy-radiology",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ImagingStudy_Radiology",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "ImagingStudy",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-immunization-certificateddate.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-immunization-certificateddate",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Immunization_CertificatedDate",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-immunization-duedateofnextdose.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-immunization-duedateofnextdose",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Immunization_DueDateOfNextDose",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-immunization-manufactureddate.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-immunization-manufactureddate",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Immunization_ManufacturedDate",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-immunization.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-immunization",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Immunization",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Immunization",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-location.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-location",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Location",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Location",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-media-endoscopy.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-media-endoscopy",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Media_Endoscopy",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Media",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medication-ingredient-drugno.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medication-ingredient-drugno",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Medication_Ingredient_DrugNo",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medication-ingredientstrength-strengthtype.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medication-ingredientstrength-strengthtype",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Medication_IngredientStrength_StrengthType",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medication.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medication",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Medication",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Medication",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration-injection.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration-injection",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationAdministration_Injection",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationAdministration",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration-location.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration-location",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_Location",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration-requestauthoredon.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration-requestauthoredon",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_RequestAuthoredOn",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration-requestdepartment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration-requestdepartment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_RequestDepartment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration-requester.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration-requester",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_Requester",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration-uncategorizedcomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration-uncategorizedcomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_UncategorizedComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministration.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministration",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationAdministration",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationAdministration",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationadministrationBase.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationadministrationBase",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationAdministrationBase",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationAdministration",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdispense-injection.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdispense-injection",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispense_Injection",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationDispense",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdispense-preparation.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdispense-preparation",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDispense_Preparation",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdispense.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdispense",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispense",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationDispense",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdispensebase.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdispensebase",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispenseBase",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationDispense",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-device.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-device",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_Device",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-dosagecomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-dosagecomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_DosageComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-injection.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-injection",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDosage_Injection",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Dosage",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-line.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-line",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_Line",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-linecomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-linecomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_LineComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-methodcomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-methodcomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_MethodComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-periodofuse.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-periodofuse",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_PeriodOfUse",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-ratecomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-ratecomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_RateComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-routecomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-routecomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_RouteComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-sitecomment.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-sitecomment",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_SiteComment",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage-usageduration.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage-usageduration",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_UsageDuration",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosage.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosage",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDosage",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Dosage",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationdosagebase.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationdosagebase",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDosageBase",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Dosage",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationquantity.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationquantity",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationQuantity",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Quantity",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationrange-unitoftime.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationrange-unitoftime",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRange_UnitOfTime",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Range",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationrange.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationrange",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRange",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Range",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationratio-amount.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationratio-amount",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_Amount",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Ratio",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationratio-doseperday.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationratio-doseperday",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_DosePerDay",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Ratio",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationratio-doseperperiod.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationratio-doseperperiod",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_DosePerPeriod",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Ratio",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationrequest-dispenserequest-expectedrepeatcount.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationrequest-dispenserequest-expectedrepeatcount",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationRequest_DispenseRequest_ExpectedRepeatCount",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationrequest-dispenserequest-instructionfordispense.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationrequest-dispenserequest-instructionfordispense",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationRequest_DispenseRequest_InstructionForDispense",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationrequest-injection.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationrequest-injection",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRequest_Injection",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationRequest",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationrequest.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationrequest",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRequest",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationRequest",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationsimplequantity.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationsimplequantity",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationSimpleQuantity",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Quantity",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationstatement-injection.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationstatement-injection",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationStatement_Injection",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationStatement",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationstatement.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationstatement",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationStatement",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "MedicationStatement",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-medicationtiming.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-medicationtiming",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationTiming",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Timing",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-bodymeasurement.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-bodymeasurement",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_BodyMeasurement",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-common.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-common",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_Common",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-bodysitestatus.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-bodysitestatus",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_DentalOral_BodySiteStatus",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-bodystructure-ecs.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-bodystructure-ecs",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_DentalOral_BodyStructure_eCS",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-ecs.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-ecs",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_DentalOral_eCS",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-missingtoothcondition.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-missingtoothcondition",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_DentalOral_MissingToothCondition",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-toothexistence.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-toothexistence",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_DentalOral_ToothExistence",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-toothroot.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-toothroot",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_DentalOral_ToothRoot",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-toothsurface.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-toothsurface",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_DentalOral_ToothSurface",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-dentaloral-toothtreatmentcondition.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-dentaloral-toothtreatmentcondition",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_DentalOral_ToothTreatmentCondition",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-electrocardiogram-deviceinterpretation.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-electrocardiogram-deviceinterpretation",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_Electrocardiogram_DeviceInterpretation",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-electrocardiogram-duration.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-electrocardiogram-duration",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_Electrocardiogram_Duration",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-electrocardiogram-numberoflead.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-electrocardiogram-numberoflead",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_Electrocardiogram_NumberOfLead",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-electrocardiogram-stresstype.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-electrocardiogram-stresstype",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Observation_Electrocardiogram_StressType",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-electrocardiogram.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-electrocardiogram",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_Electrocardiogram",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-endoscopy.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-endoscopy",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_Endoscopy",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-labresult.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-labresult",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_LabResult",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-microbiology.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-microbiology",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_Microbiology",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-physicalexam.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-physicalexam",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_PhysicalExam",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-radiology-findings.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-radiology-findings",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_Radiology_Findings",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-radiology-impression.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-radiology-impression",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_Radiology_Impression",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-socialhistory.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-socialhistory",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_SocialHistory",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-observation-vitalsigns.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-observation-vitalsigns",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_VitalSigns",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Observation",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-organization-insuranceorganizationcategory.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-organization-insuranceorganizationcategory",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Organization_InsuranceOrganizationCategory",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-organization-insuranceorganizationno.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-organization-insuranceorganizationno",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Organization_InsuranceOrganizationNo",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-organization-prefectureno.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-organization-prefectureno",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Organization_PrefectureNo",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-organization.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-organization",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Organization",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Organization",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-patient-race.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-patient-race",
+      "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Patient_Race",
+      "version" : "1.2.0",
+      "kind" : "complex-type",
+      "type" : "Extension",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-patient.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-patient",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Patient",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Patient",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-practitioner.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-practitioner",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Practitioner",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Practitioner",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-practitionerrole.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-practitionerrole",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_PractitionerRole",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "PractitionerRole",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-procedure.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-procedure",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Procedure",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Procedure",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-relatedperson.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-relatedperson",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_RelatedPerson",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "RelatedPerson",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-researchstudy.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-researchstudy",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ResearchStudy",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "ResearchStudy",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-researchsubject.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-researchsubject",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ResearchSubject",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "ResearchSubject",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-servicerequest-common.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-servicerequest-common",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ServiceRequest_Common",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "ServiceRequest",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "StructureDefinition-jp-specimen-common.json",
+      "resourceType" : "StructureDefinition",
+      "id" : "jp-specimen-common",
+      "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Specimen_Common",
+      "version" : "1.2.0",
+      "kind" : "resource",
+      "type" : "Specimen",
+      "derivation" : "constraint"
+    },
+    {
+      "filename" : "ValueSet-jp-condition-bodysite-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-condition-bodysite-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Condition_BodySite_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-condition-disease-outcome-receipt-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-condition-disease-outcome-receipt-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ConditionDiseaseOutcomeReceipt_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-bodysite-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-bodysite-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalBodySite_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-bodysitestatus-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-bodysitestatus-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalBodySiteStatus_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-fundamentalstatus-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-fundamentalstatus-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalFundamentalStatus_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-missingteeth-observation-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-missingteeth-observation-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalMissingTeethObservation_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-presentteeth-observation-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-presentteeth-observation-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalPresentTeethObservation_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-rootbodystructure-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-rootbodystructure-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalRootBodyStructure_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-simple-missingteeth-observation-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-simple-missingteeth-observation-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalSimpleMissingTeethObservation_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-simple-presentteeth-observation-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-simple-presentteeth-observation-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalSimplePresentTeethObservation_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-surfacebodystructure-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-surfacebodystructure-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalSurfaceBodyStructure_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dental-teethobservation-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dental-teethobservation-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalTeethObservation_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-dicommodality-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-dicommodality-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DICOMModality_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-imagingstudy-radiology-bodysite-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-imagingstudy-radiology-bodysite-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ImagingStudy_Radiology_BodySite_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-bodysite-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-bodysite-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Observation_BodySite_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-detailed-dental-category-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-detailed-dental-category-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationDetailedDentalCategory_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-electrocardiogram-component-code-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-electrocardiogram-component-code-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationElectrocardiogramComponentCode_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-electrocardiogram-duration-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-electrocardiogram-duration-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationElectrocardiogramDuration_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-electrocardiogram-extracategory-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-electrocardiogram-extracategory-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationElectrocardiogramExtraCategory_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-electrocardiogram-stresstype-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-electrocardiogram-stresstype-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationElectrocardiogramStressType_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-endoscopy-code-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-endoscopy-code-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationEndoscopyCode_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-endoscoy-value-jed-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-endoscoy-value-jed-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationEndoscopyValueJed_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-observation-radiology-code-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-observation-radiology-code-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationRadiologyCode_VS",
+      "version" : "1.2.0"
+    },
+    {
+      "filename" : "ValueSet-jp-undefined-vs.json",
+      "resourceType" : "ValueSet",
+      "id" : "jp-undefined-vs",
+      "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Undefined_VS",
+      "version" : "1.2.0"
+    }
+  ]
+}

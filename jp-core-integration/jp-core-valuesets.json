@@ -1,0 +1,65 @@
+{
+  "resourceType": "Bundle",
+  "id": "jp-core-valuesets",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "jp-condition-bodysite-vs",
+        "url": "http://jpfhir.jp/fhir/core/ValueSet/JP_ConditionBodySite_VS",
+        "version": "1.2.0",
+        "name": "JP_ConditionBodySite_VS",
+        "title": "JP Core Condition BodySite ValueSet",
+        "status": "active",
+        "description": "病名・状態の対象となる身体部位のコード",
+        "compose": {
+          "include": [
+            {
+              "system": "http://snomed.info/sct"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "jp-observation-bodysite-vs",
+        "url": "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationBodySite_VS",
+        "version": "1.2.0",
+        "name": "JP_ObservationBodySite_VS",
+        "title": "JP Core Observation BodySite ValueSet",
+        "status": "active",
+        "description": "検査の対象となる身体部位のコード",
+        "compose": {
+          "include": [
+            {
+              "system": "http://snomed.info/sct"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "jp-undefined-cs",
+        "url": "http://jpfhir.jp/fhir/core/CodeSystem/JP_Undefined_CS",
+        "version": "1.2.0",
+        "name": "JP_Undefined_CS",
+        "title": "JP Core Undefined CodeSystem",
+        "status": "active",
+        "description": "未定義のコードシステム。使用する予定のコードシステムが利用できない場合や方針未決定の場合等に割り振る特別なリソースである。",
+        "content": "complete",
+        "concept": [
+          {
+            "code": "TBD",
+            "display": "To Be Determined",
+            "definition": "未定義"
+          }
+        ]
+      }
+    }
+  ]
+}

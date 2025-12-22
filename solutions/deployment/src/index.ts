@@ -5,7 +5,7 @@
 
 import { generateServerlessRouter } from '@aws/fhir-works-on-aws-routing';
 import serverless from 'serverless-http';
-import { getFhirConfig, genericResources } from './config';
+import { getFhirConfig, genericResources } from './jp-core-config';
 
 export const ensureAsyncInit = async (initPromise: Promise<any>): Promise<void> => {
   try {

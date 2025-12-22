@@ -24,7 +24,7 @@
     "@aws-cdk/aws-iam:minimizePolicies": true,
     "@aws-cdk/customresources:installLatestAwsSdkDefault": false,
     "@aws-cdk/core:target-partitions": ["aws", "aws-cn"],
-    "region": "us-west-2",
+    "region": "ap-northeast-1",
     "stage": "dev",
     "enableMultiTenancy": false,
     "enableSubscriptions": false,
