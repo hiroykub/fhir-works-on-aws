@@ -94,7 +94,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **FHIR Configuration**: Updated to use JP Core profiles as primary configuration
 - **Search Service**: Enhanced ElasticSearch with JP Core search parameters
 - **Validation**: Integrated JP Core profile validation with HAPI FHIR validator
-- **Node.js Version**: Updated from 16-18 to 18-24 range for deployment compatibility
+- **Node.js Version**: Updated from 16-18 to 22 range for deployment compatibility
 - **Region Configuration**: Set default region to ap-northeast-1 (Tokyo)
 
 ### Technical Details

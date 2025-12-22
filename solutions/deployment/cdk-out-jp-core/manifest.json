@@ -1,0 +1,1248 @@
+{
+  "version": "32.0.0",
+  "artifacts": {
+    "fhir-service-dev.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "fhir-service-dev.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "fhir-service-dev": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://559814111173/ap-northeast-1",
+      "properties": {
+        "templateFile": "fhir-service-dev.template.json",
+        "tags": {
+          "FHIR_SERVICE": "fhir-service-ap-northeast-1-dev"
+        },
+        "validateOnSynth": false,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::559814111173:role/cdk-hnb659fds-deploy-role-559814111173-ap-northeast-1",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::559814111173:role/cdk-hnb659fds-cfn-exec-role-559814111173-ap-northeast-1",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-559814111173-ap-northeast-1/19c4aeec7e56cb21836040ccfcb16241e7cc4cf2d06b77f9a9a0885ca9e3aa53.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "fhir-service-dev.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::559814111173:role/cdk-hnb659fds-lookup-role-559814111173-ap-northeast-1",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "fhir-service-dev.assets"
+      ],
+      "metadata": {
+        "/fhir-service-dev": [
+          {
+            "type": "aws:cdk:stack-tags",
+            "data": [
+              {
+                "Key": "FHIR_SERVICE",
+                "Value": "fhir-service-ap-northeast-1-dev"
+              }
+            ]
+          }
+        ],
+        "/fhir-service-dev/exportGlueWorkerType": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "exportGlueWorkerType"
+          }
+        ],
+        "/fhir-service-dev/exportGlueNumberWorkers": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "exportGlueNumberWorkers"
+          }
+        ],
+        "/fhir-service-dev/isDev": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "isDev"
+          }
+        ],
+        "/fhir-service-dev/backupKMSKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "backupKMSKey59A2AA1E"
+          }
+        ],
+        "/fhir-service-dev/dynamodbKMSKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "dynamodbKMSKeyF1FB287B"
+          }
+        ],
+        "/fhir-service-dev/s3KMSKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "s3KMSKey157BDF57"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchKMSKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchKMSKey93ABA65A"
+          }
+        ],
+        "/fhir-service-dev/logKMSKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "logKMSKey9610AF30"
+          }
+        ],
+        "/fhir-service-dev/snsKMSKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "snsKMSKeyBEB89E61"
+          }
+        ],
+        "/fhir-service-dev/s3KMSKeyAlias/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "s3KMSKeyAlias963904AD"
+          }
+        ],
+        "/fhir-service-dev/dynamoDbKMSKeyAlias/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "dynamoDbKMSKeyAlias797442F3"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchKMSKeyAlias/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchKMSKeyAliasAB912E96"
+          }
+        ],
+        "/fhir-service-dev/logKMSKeyAlias/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "logKMSKeyAliasCAC4738C"
+          }
+        ],
+        "/fhir-service-dev/snsKMSKeyAlias/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "snsKMSKeyAlias41267249"
+          }
+        ],
+        "/fhir-service-dev/regionMap": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "regionMap"
+          },
+          {
+            "type": "aws:cdk:info",
+            "data": "Consider making this CfnMapping a lazy mapping by providing `lazy: true`: either no findInMap was called or every findInMap could be immediately resolved without using Fn::FindInMap",
+            "trace": [
+              "Annotations.addMessage (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/annotations.js:1:1071)",
+              "Annotations.addInfo (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/annotations.js:1:586)",
+              "CfnMapping.informLazyUse (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/cfn-mapping.js:1:1657)",
+              "CfnMapping._toCloudFormation (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/cfn-mapping.js:1:1486)",
+              "/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:3691",
+              "findTokens (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/resolve.js:1:3627)",
+              "findAllReferences (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:3668)",
+              "resolveReferences (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:719)",
+              "prepareApp (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/prepare-app.js:1:586)",
+              "synthesize (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/synthesis.js:1:922)",
+              "App.synth (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/stage.js:1:2052)",
+              "process.<anonymous> (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/app.js:1:1448)",
+              "Object.onceWrapper (node:events:634:26)",
+              "process.emit (node:events:519:28)",
+              "process.emit (node:domain:489:12)",
+              "process.emit.sharedData.processEmitHook.installedValue [as emit] (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/@cspotcode+source-map-support@0.8.1/node_modules/@cspotcode/source-map-support/source-map-support.js:745:40)"
+            ]
+          }
+        ],
+        "/fhir-service-dev/kibanaUserPool": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "kibanaUserPool"
+          }
+        ],
+        "/fhir-service-dev/kibanaUserPoolDomain": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "kibanaUserPoolDomain"
+          }
+        ],
+        "/fhir-service-dev/kibanaUserPoolClient": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "kibanaUserPoolClient"
+          }
+        ],
+        "/fhir-service-dev/kibanaIdentityPool": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "kibanaIdentityPool"
+          }
+        ],
+        "/fhir-service-dev/kibanaCognitoRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "kibanaCognitoRole560146F4"
+          }
+        ],
+        "/fhir-service-dev/adminKibanaAccessRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "adminKibanaAccessRoleFEF46525"
+          }
+        ],
+        "/fhir-service-dev/identityPoolRoleAttachment": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "identityPoolRoleAttachment"
+          }
+        ],
+        "/fhir-service-dev/searchLogs/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "searchLogsD6CB2FDA"
+          }
+        ],
+        "/fhir-service-dev/searchLogsResourcePolicy/ResourcePolicy": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "searchLogsResourcePolicyF722BE77"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchDomain/ESLogGroupPolicyc8a9448595eff0ab2cd7aca4ccb56b5effd7f32954/Resource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchDomainESLogGroupPolicyc8a9448595eff0ab2cd7aca4ccb56b5effd7f32954C08A6FE2"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchDomain/ESLogGroupPolicyc8a9448595eff0ab2cd7aca4ccb56b5effd7f32954/CustomResourcePolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchDomainESLogGroupPolicyc8a9448595eff0ab2cd7aca4ccb56b5effd7f32954CustomResourcePolicy14D7B179"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchDomain/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchDomain922C627D"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchDomain/AccessPolicy/Resource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchDomainAccessPolicy2F829787"
+          }
+        ],
+        "/fhir-service-dev/elasticSearchDomain/AccessPolicy/CustomResourcePolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticSearchDomainAccessPolicyCustomResourcePolicy25A433EE"
+          }
+        ],
+        "/fhir-service-dev/AWS679f53fac002430cb0da5b7982bd2287/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleC1EA0FF2"
+          }
+        ],
+        "/fhir-service-dev/AWS679f53fac002430cb0da5b7982bd2287/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AWS679f53fac002430cb0da5b7982bd2287ServiceRoleDefaultPolicyD28E1A5E"
+          }
+        ],
+        "/fhir-service-dev/AWS679f53fac002430cb0da5b7982bd2287/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AWS679f53fac002430cb0da5b7982bd22872D164C4C"
+          }
+        ],
+        "/fhir-service-dev/fhirLogsBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirLogsBucket5D12405B"
+          }
+        ],
+        "/fhir-service-dev/fhirLogsBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirLogsBucketPolicy8BF0FB7E"
+          }
+        ],
+        "/fhir-service-dev/resource-db-dev": [
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "resourcedbdev03CB0A26"
+            }
+          }
+        ],
+        "/fhir-service-dev/resource-db-dev/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "resourcedbdev03CB0A26"
+          }
+        ],
+        "/fhir-service-dev/export-request-dev": [
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "exportrequestdev36CAA6DB"
+            }
+          }
+        ],
+        "/fhir-service-dev/export-request-dev/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "exportrequestdev36CAA6DB"
+          }
+        ],
+        "/fhir-service-dev/glueJobRelatedLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "glueJobRelatedLambdaRoleD93777F3"
+          }
+        ],
+        "/fhir-service-dev/glueJobRelatedLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "glueJobRelatedLambdaRoleDefaultPolicyE3313CC8"
+          }
+        ],
+        "/fhir-service-dev/glueScriptsBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "glueScriptsBucket153E34CA"
+          }
+        ],
+        "/fhir-service-dev/glueScriptsBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "glueScriptsBucketPolicy977CD37A"
+          }
+        ],
+        "/fhir-service-dev/bulkExportResultsBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "bulkExportResultsBucketD1DC59D2"
+          }
+        ],
+        "/fhir-service-dev/bulkExportResultsBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "bulkExportResultsBucketPolicy63A0760D"
+          }
+        ],
+        "/fhir-service-dev/glueJobRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "glueJobRole17DB3B8A"
+          }
+        ],
+        "/fhir-service-dev/glueJobSecurityConfig": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "glueJobSecurityConfig"
+          }
+        ],
+        "/fhir-service-dev/exportGlueJob": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "exportGlueJob"
+          }
+        ],
+        "/fhir-service-dev/exportResultsSignerRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "exportResultsSignerRoleAA8C8E3D"
+          }
+        ],
+        "/fhir-service-dev/updateStatusLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateStatusLambdaRole23BAF95B"
+          }
+        ],
+        "/fhir-service-dev/updateStatusLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateStatusLambdaRoleDefaultPolicy8F46ACA9"
+          }
+        ],
+        "/fhir-service-dev/uploadGlueScriptsLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "uploadGlueScriptsLambdaRole7BFE4C79"
+          }
+        ],
+        "/fhir-service-dev/uploadGlueScriptsLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "uploadGlueScriptsLambdaRoleDefaultPolicy8A101229"
+          }
+        ],
+        "/fhir-service-dev/fhirBinaryBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirBinaryBucket6FE2A212"
+          }
+        ],
+        "/fhir-service-dev/fhirBinaryBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirBinaryBucketPolicy57122748"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsKey751160C0"
+          }
+        ],
+        "/fhir-service-dev/restHookDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookDLQF9A10D41"
+          }
+        ],
+        "/fhir-service-dev/restHookDLQ/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookDLQPolicyA26C3652"
+          }
+        ],
+        "/fhir-service-dev/restHookQueue/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookQueue5474ADF2"
+          }
+        ],
+        "/fhir-service-dev/restHookQueue/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookQueuePolicy530B3466"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsTopic": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsTopic"
+          }
+        ],
+        "/fhir-service-dev/restHookSubscription": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookSubscription"
+          }
+        ],
+        "/fhir-service-dev/restHookLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookLambdaRole2991E0FF"
+          }
+        ],
+        "/fhir-service-dev/restHookLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "restHookLambdaRoleDefaultPolicy839A9D18"
+          }
+        ],
+        "/fhir-service-dev/userPool/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "userPoolDC9497E0"
+          }
+        ],
+        "/fhir-service-dev/userPoolClient": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "userPoolClient"
+          }
+        ],
+        "/fhir-service-dev/userPoolDomain": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "userPoolDomain"
+          }
+        ],
+        "/fhir-service-dev/practitionerUserGroup": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "practitionerUserGroup"
+          }
+        ],
+        "/fhir-service-dev/nonPractitionerUserGroup": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "nonPractitionerUserGroup"
+          }
+        ],
+        "/fhir-service-dev/auditorUserGroup": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "auditorUserGroup"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayLogGroup/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayLogGroup8756001F"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApi8534E27B"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/CloudWatchRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiCloudWatchRole03577795"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Account": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiAccountBBD0C58E"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Deployment/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiDeploymentA43533E212a9eaccfde6b37b30f09a16f052da3b"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/DeploymentStage.dev/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiDeploymentStagedev0F5F0376"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Endpoint": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiEndpointFBFD80D6"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/ANY/ApiPermission.fhirservicedevapiGatewayRestApi03991EEB.ANY..": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiANYApiPermissionfhirservicedevapiGatewayRestApi03991EEBANYCBE28C30"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/ANY/ApiPermission.Test.fhirservicedevapiGatewayRestApi03991EEB.ANY..": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiANYApiPermissionTestfhirservicedevapiGatewayRestApi03991EEBANY2969142B"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/ANY/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiANY17F4F6BB"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/{proxy+}/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiproxyDF9831E0"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/{proxy+}/ANY/ApiPermission.fhirservicedevapiGatewayRestApi03991EEB.ANY..{proxy+}": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiproxyANYApiPermissionfhirservicedevapiGatewayRestApi03991EEBANYproxyAF59B1F0"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/{proxy+}/ANY/ApiPermission.Test.fhirservicedevapiGatewayRestApi03991EEB.ANY..{proxy+}": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiproxyANYApiPermissionTestfhirservicedevapiGatewayRestApi03991EEBANYproxy1A49AEDA"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/{proxy+}/ANY/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiproxyANY97A56A8D"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/metadata/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApimetadata0B85A308"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/metadata/GET/ApiPermission.fhirservicedevapiGatewayRestApi03991EEB.GET..metadata": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApimetadataGETApiPermissionfhirservicedevapiGatewayRestApi03991EEBGETmetadata89AA644E"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/metadata/GET/ApiPermission.Test.fhirservicedevapiGatewayRestApi03991EEB.GET..metadata": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApimetadataGETApiPermissionTestfhirservicedevapiGatewayRestApi03991EEBGETmetadata4241A1BA"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/metadata/GET/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApimetadataGETC32711CA"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/tenant/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApitenant3AC6B7D0"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/tenant/{tenantId}/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApitenanttenantIdBFFA5EB9"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/tenant/{tenantId}/metadata/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApitenanttenantIdmetadataBDA7E4AD"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/tenant/{tenantId}/metadata/GET/ApiPermission.fhirservicedevapiGatewayRestApi03991EEB.GET..tenant.{tenantId}.metadata": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApitenanttenantIdmetadataGETApiPermissionfhirservicedevapiGatewayRestApi03991EEBGETtenanttenantIdmetadataEBBE14A5"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/tenant/{tenantId}/metadata/GET/ApiPermission.Test.fhirservicedevapiGatewayRestApi03991EEB.GET..tenant.{tenantId}.metadata": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApitenanttenantIdmetadataGETApiPermissionTestfhirservicedevapiGatewayRestApi03991EEBGETtenanttenantIdmetadata8A7D4FEE"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/Default/tenant/{tenantId}/metadata/GET/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApitenanttenantIdmetadataGET7FB4CD6F"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/developerApiKey/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApideveloperApiKey00DF1273"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/apiUsagePlan/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiapiUsagePlan9D05D8F7"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayRestApi/apiUsagePlan/UsagePlanKeyResource:fhirservicedevapiGatewayRestApideveloperApiKey3ECC676F": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayRestApiapiUsagePlanUsagePlanKeyResourcefhirservicedevapiGatewayRestApideveloperApiKey3ECC676F1060D13B"
+          }
+        ],
+        "/fhir-service-dev/startExportJobLambdaFunctionDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "startExportJobLambdaFunctionDLQ0C5AB55A"
+          }
+        ],
+        "/fhir-service-dev/startExportJobLambdaFunctionDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "startExportJobLambdaFunctionDLQHttpsOnlyPolicy5463DABE"
+          }
+        ],
+        "/fhir-service-dev/startExportJobLambdaFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "startExportJobLambdaFunction35A64AF6"
+          }
+        ],
+        "/fhir-service-dev/stopExportJobLambdaFunctionDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stopExportJobLambdaFunctionDLQB218520B"
+          }
+        ],
+        "/fhir-service-dev/stopExportJobLambdaFunctionDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stopExportJobLambdaFunctionDLQHttpsOnlyPolicyD4B6CE64"
+          }
+        ],
+        "/fhir-service-dev/stopExportJobLambdaFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stopExportJobLambdaFunctionFAC9AE9E"
+          }
+        ],
+        "/fhir-service-dev/getJobStatusLambdaFunctionDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "getJobStatusLambdaFunctionDLQF1D6B578"
+          }
+        ],
+        "/fhir-service-dev/getJobStatusLambdaFunctionDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "getJobStatusLambdaFunctionDLQHttpsOnlyPolicy61F96CB9"
+          }
+        ],
+        "/fhir-service-dev/getJobStatusLambdaFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "getJobStatusLambdaFunctionEC235671"
+          }
+        ],
+        "/fhir-service-dev/updateStatusLambdaFunctionDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateStatusLambdaFunctionDLQBC56BAF3"
+          }
+        ],
+        "/fhir-service-dev/updateStatusLambdaFunctionDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateStatusLambdaFunctionDLQHttpsOnlyPolicyD3061FC7"
+          }
+        ],
+        "/fhir-service-dev/updateStatusLambdaFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateStatusLambdaFunction1BDCCFD6"
+          }
+        ],
+        "/fhir-service-dev/uploadGlueScriptsLambdaFunctionDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "uploadGlueScriptsLambdaFunctionDLQ7C490A7A"
+          }
+        ],
+        "/fhir-service-dev/uploadGlueScriptsLambdaFunctionDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "uploadGlueScriptsLambdaFunctionDLQHttpsOnlyPolicy909A90D5"
+          }
+        ],
+        "/fhir-service-dev/uploadGlueScriptsLambdaFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "uploadGlueScriptsLambdaFunction012B34B4"
+          }
+        ],
+        "/fhir-service-dev/updateSearchMappingsLambdaFunctionDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateSearchMappingsLambdaFunctionDLQ80840FD5"
+          }
+        ],
+        "/fhir-service-dev/updateSearchMappingsLambdaFunctionDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateSearchMappingsLambdaFunctionDLQHttpsOnlyPolicy76840939"
+          }
+        ],
+        "/fhir-service-dev/updateSearchMappingsLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateSearchMappingsLambdaRole1DD04002"
+          }
+        ],
+        "/fhir-service-dev/updateSearchMappingsLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateSearchMappingsLambdaRoleDefaultPolicy14EE242E"
+          }
+        ],
+        "/fhir-service-dev/updateSearchMappingsLambdaFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateSearchMappingsLambdaFunctionC051ABCB"
+          }
+        ],
+        "/fhir-service-dev/updateSearchMappingsCustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "updateSearchMappingsCustomResource"
+          }
+        ],
+        "/fhir-service-dev/bulkExportStateMachineLogs/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "bulkExportStateMachineLogs5B21DF98"
+          }
+        ],
+        "/fhir-service-dev/bulkExportStateMachine/Role/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "bulkExportStateMachineRoleC84B0CDA"
+          }
+        ],
+        "/fhir-service-dev/bulkExportStateMachine/Role/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "bulkExportStateMachineRoleDefaultPolicy06009551"
+          }
+        ],
+        "/fhir-service-dev/bulkExportStateMachine/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "bulkExportStateMachineA9B09282"
+          }
+        ],
+        "/fhir-service-dev/uploadGlueScriptsCustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "uploadGlueScriptsCustomResource"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayAuthorizer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayAuthorizer0186C2B6"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsMatcherDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsMatcherDLQE52F5D25"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsMatcherDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsMatcherDLQHttpsOnlyPolicy20BA4363"
+          }
+        ],
+        "/fhir-service-dev/fhirServerDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServerDLQ6F865608"
+          }
+        ],
+        "/fhir-service-dev/fhirServerDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServerDLQHttpsOnlyPolicyB5F83C91"
+          }
+        ],
+        "/fhir-service-dev/fhirServerLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServerLambdaRoleCDA49D12"
+          }
+        ],
+        "/fhir-service-dev/fhirServerLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServerLambdaRoleDefaultPolicy1E76491F"
+          }
+        ],
+        "/fhir-service-dev/fhirServer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServer7884A170"
+          }
+        ],
+        "/fhir-service-dev/fhirServer/CurrentVersion/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServerCurrentVersion70CB0729bbc502ae15545b1beb119494985653db"
+          }
+        ],
+        "/fhir-service-dev/fhirServer/Aliasfhir-server-lambda-dev/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirServerAliasfhirserverlambdadevA06F1D08"
+          }
+        ],
+        "/fhir-service-dev/ddbToEsDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEsDLQ9D8E5020"
+          }
+        ],
+        "/fhir-service-dev/DdbToEsLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DdbToEsLambdaRole168C1EC9"
+          }
+        ],
+        "/fhir-service-dev/DdbToEsLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "DdbToEsLambdaRoleDefaultPolicy721DFFE0"
+          }
+        ],
+        "/fhir-service-dev/ddbToEs/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEs599E8F59"
+          }
+        ],
+        "/fhir-service-dev/ddbToEs/DynamoDBEventSource:fhirservicedevresourcedbdev49EF58AA/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEsDynamoDBEventSourcefhirservicedevresourcedbdev49EF58AA4B4A4FCF"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaperDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperDLQ42E11DCD"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaperDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperDLQHttpsOnlyPolicyE9A8D244"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaperRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperRoleF3972940"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaperRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperRoleDefaultPolicy526D18BC"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaper/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperA9FF758F"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaperScheduleEvent/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperScheduleEvent661644F9"
+          }
+        ],
+        "/fhir-service-dev/subscriptionReaperScheduleEvent/AllowEventRulefhirservicedevsubscriptionReaperEA9E6448": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionReaperScheduleEventAllowEventRulefhirservicedevsubscriptionReaperEA9E6448C616A7B4"
+          }
+        ],
+        "/fhir-service-dev/ddbToEsDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEsDLQHttpsOnlyPolicyB6E51A71"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsMatcherLambdaRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsMatcherLambdaRoleBCBB6F24"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsMatcherLambdaRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsMatcherLambdaRoleDefaultPolicyBA891D35"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsMatcher/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsMatcher14F2F139"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsRestHookDLQ/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsRestHookDLQ8D6A060A"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsRestHookDLQHttpsOnlyPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsRestHookDLQHttpsOnlyPolicy343EC9D4"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsRestHook/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsRestHook4A821616"
+          }
+        ],
+        "/fhir-service-dev/subscriptionsRestHook/SqsEventSource:fhirservicedevrestHookQueueB82603BB/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "subscriptionsRestHookSqsEventSourcefhirservicedevrestHookQueueB82603BB90859C86"
+          }
+        ],
+        "/fhir-service-dev/fhirWorksAlarmSNSTopic/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirWorksAlarmSNSTopic88A8182D"
+          }
+        ],
+        "/fhir-service-dev/fhirWorksAlarmSNSTopicPolicy": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirWorksAlarmSNSTopicPolicy"
+          }
+        ],
+        "/fhir-service-dev/ddbToEsErrorAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEsErrorAlarm164BE890"
+          }
+        ],
+        "/fhir-service-dev/ddbToEsIteratorAgeAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEsIteratorAgeAlarmB527611D"
+          }
+        ],
+        "/fhir-service-dev/ddbToEsDLQDepthAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ddbToEsDLQDepthAlarm27FDF5D3"
+          }
+        ],
+        "/fhir-service-dev/fhirLambdaErrorAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirLambdaErrorAlarm24E1FB77"
+          }
+        ],
+        "/fhir-service-dev/fhirLambdaLatencyAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "fhirLambdaLatencyAlarmA8EA9363"
+          }
+        ],
+        "/fhir-service-dev/apiGateway5XXErrorAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGateway5XXErrorAlarm1D03D2D0"
+          }
+        ],
+        "/fhir-service-dev/apiGateway4XXErrorAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGateway4XXErrorAlarmA7A234AD"
+          }
+        ],
+        "/fhir-service-dev/apiGatewayLatencyAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apiGatewayLatencyAlarm5CE58125"
+          }
+        ],
+        "/fhir-service-dev/clusterStatusRedAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterStatusRedAlarm7712C6BF"
+          }
+        ],
+        "/fhir-service-dev/clusterStatusYellowAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterStatusYellowAlarmABB2FAAB"
+          }
+        ],
+        "/fhir-service-dev/clusterCPUUtilizationTooHighAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterCPUUtilizationTooHighAlarm2E308CD6"
+          }
+        ],
+        "/fhir-service-dev/clusterFreeStorageSpaceTooLowAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterFreeStorageSpaceTooLowAlarm125A3AA3"
+          }
+        ],
+        "/fhir-service-dev/clusterIndexWritesBlockedTooHighAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterIndexWritesBlockedTooHighAlarm676E4252"
+          }
+        ],
+        "/fhir-service-dev/clusterJVMMemoryPressureTooHighAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterJVMMemoryPressureTooHighAlarm451EA3D0"
+          }
+        ],
+        "/fhir-service-dev/clusterKMSKeyErrorAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterKMSKeyErrorAlarm0DB81118"
+          }
+        ],
+        "/fhir-service-dev/clusterKMSKeyInaccessibleAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterKMSKeyInaccessibleAlarm0C0E6335"
+          }
+        ],
+        "/fhir-service-dev/clusterKibanaHealthyNodesTooLowAlarm/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "clusterKibanaHealthyNodesTooLowAlarm0D2829D2"
+          }
+        ],
+        "/fhir-service-dev/userPoolId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "userPoolId"
+          }
+        ],
+        "/fhir-service-dev/userPoolAppClientId": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "userPoolAppClientId"
+          }
+        ],
+        "/fhir-service-dev/FHIRBinaryBucket": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FHIRBinaryBucket"
+          }
+        ],
+        "/fhir-service-dev/resourceDynamoDbTableArnOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "resourceDynamoDbTableArnOutput"
+          }
+        ],
+        "/fhir-service-dev/resourceDynamoDbTableStreamArnOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "resourceDynamoDbTableStreamArnOutput"
+          }
+        ],
+        "/fhir-service-dev/exportRequestDynamoDbTableArnOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "exportRequestDynamoDbTableArnOutput"
+          }
+        ],
+        "/fhir-service-dev/elasticsearchDomainEndpointOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticsearchDomainEndpointOutput"
+          }
+        ],
+        "/fhir-service-dev/developerApiKeyOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "developerApiKeyOutput"
+          }
+        ],
+        "/fhir-service-dev/elasticsearchDomainKibanaEndpointOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticsearchDomainKibanaEndpointOutput"
+          }
+        ],
+        "/fhir-service-dev/elasticsearchKibanaUserPoolIdOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticsearchKibanaUserPoolIdOutput"
+          }
+        ],
+        "/fhir-service-dev/elasticsearchKibanaUserPoolAppClientIdOutput": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "elasticsearchKibanaUserPoolAppClientIdOutput"
+          }
+        ],
+        "/fhir-service-dev/FhirWorksAppRegistry/FhirWorksAppRegistry-AppRegistryApplicationArn": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FhirWorksAppRegistryFhirWorksAppRegistryAppRegistryApplicationArnD6FD78F9"
+          }
+        ],
+        "/fhir-service-dev/FhirWorksAppRegistry-Solution": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FhirWorksAppRegistrySolution"
+          },
+          {
+            "type": "aws:cdk:info",
+            "data": "Consider making this CfnMapping a lazy mapping by providing `lazy: true`: either no findInMap was called or every findInMap could be immediately resolved without using Fn::FindInMap",
+            "trace": [
+              "Annotations.addMessage (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/annotations.js:1:1071)",
+              "Annotations.addInfo (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/annotations.js:1:586)",
+              "CfnMapping.informLazyUse (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/cfn-mapping.js:1:1657)",
+              "CfnMapping._toCloudFormation (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/cfn-mapping.js:1:1486)",
+              "/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:3691",
+              "findTokens (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/resolve.js:1:3627)",
+              "findAllReferences (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:3668)",
+              "resolveReferences (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/refs.js:1:719)",
+              "prepareApp (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/prepare-app.js:1:586)",
+              "synthesize (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/private/synthesis.js:1:922)",
+              "App.synth (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/stage.js:1:2052)",
+              "process.<anonymous> (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/aws-cdk-lib@2.85.0_constructs@10.1.244/node_modules/aws-cdk-lib/core/lib/app.js:1:1448)",
+              "Object.onceWrapper (node:events:634:26)",
+              "process.emit (node:events:519:28)",
+              "process.emit (node:domain:489:12)",
+              "process.emit.sharedData.processEmitHook.installedValue [as emit] (/Users/hiroykub/kiro-projects/fhir-works-on-aws/common/temp/node_modules/.pnpm/@cspotcode+source-map-support@0.8.1/node_modules/@cspotcode/source-map-support/source-map-support.js:745:40)"
+            ]
+          }
+        ],
+        "/fhir-service-dev/FhirWorksAppRegistry-Application/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FhirWorksAppRegistryApplicationF9543E0E"
+          }
+        ],
+        "/fhir-service-dev/FhirWorksAppRegistry-Application/ApplicationManagerUrl": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FhirWorksAppRegistryApplicationApplicationManagerUrl10243DEF"
+          }
+        ],
+        "/fhir-service-dev/FhirWorksAppRegistry-Application/AttributeGroupAssociationd728b746ecde": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FhirWorksAppRegistryApplicationAttributeGroupAssociationd728b746ecdeE5293CF1"
+          }
+        ],
+        "/fhir-service-dev/AppRegistryAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AppRegistryAssociation"
+          }
+        ],
+        "/fhir-service-dev/FhirWorksAppRegistry-AttributeGroup/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "FhirWorksAppRegistryAttributeGroup0C25BEEB"
+          }
+        ],
+        "/fhir-service-dev/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ]
+      },
+      "displayName": "fhir-service-dev"
+    },
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    }
+  }
+}

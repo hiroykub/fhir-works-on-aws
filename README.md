@@ -70,7 +70,7 @@
 
 ### 前提条件
 
-- Node.js 18-24
+- Node.js 22 (AWS Lambda nodejs22.x対応)
 - AWS CLI設定済み
 - AWS CDK v2
 
