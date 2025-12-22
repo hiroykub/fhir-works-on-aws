@@ -1,10 +1,159 @@
-# FHIR Works on AWS
+# FHIR Works on AWS - JP Core Integration
 
-# End of Life
+## 🏥 JP Core FHIR Implementation Guide v1.2.0 統合版
+
+このリポジトリは、[FHIR Works on AWS](https://github.com/aws-solutions/fhir-works-on-aws)に[JP Core FHIR Implementation Guide v1.2.0](https://jpfhir.jp/fhir/core/1.2.0/)を統合した日本の医療制度対応版です。
+
+### ✨ 主な特徴
+
+- **JP Core v1.2.0完全対応**: 208個のリソース（111 StructureDefinitions、50+拡張、24 ValueSets、17 CodeSystems）
+- **日本の医療制度対応**: 保険証情報、医療機関番号、都道府県番号などの日本固有の識別子
+- **日本語対応**: 患者名のカナ名ソート、日本語住所表記
+- **AWS完全統合**: ap-northeast-1（東京）リージョンでの運用最適化
+
+### 🚀 デプロイ済み環境
+
+- **FHIR API エンドポイント**: https://a1iz6vanvi.execute-api.ap-northeast-1.amazonaws.com/dev/
+- **AWSアカウント**: 559814111173
+- **リージョン**: ap-northeast-1 (東京)
+- **ステータス**: 稼働中
+
+## 📋 Original FHIR Works on AWS - End of Life Notice
 
 **FHIR Works on AWS has reached End of Life. This repository will be archived and set as read only. For migration alternatives please read the End of Life Notice below.**
 
-## **End of Life Notice**
+## 🏥 JP Core統合リソース
+
+### 対応プロファイル（18種類）
+
+| リソース | JP Coreプロファイル | 説明 |
+|---------|-------------------|------|
+| Patient | JP_Patient | 患者情報（カナ名、人種情報対応） |
+| Organization | JP_Organization | 組織情報（医療機関番号、都道府県番号対応） |
+| Practitioner | JP_Practitioner | 医療従事者情報 |
+| PractitionerRole | JP_PractitionerRole | 医療従事者役割情報 |
+| Location | JP_Location | 所在場所情報 |
+| Encounter | JP_Encounter | 来院・入院情報 |
+| Condition | JP_Condition | 病名・状態情報 |
+| AllergyIntolerance | JP_AllergyIntolerance | アレルギー・不耐症情報 |
+| Medication | JP_Medication | 薬剤情報 |
+| MedicationRequest | JP_MedicationRequest | 薬剤処方情報 |
+| MedicationDispense | JP_MedicationDispense | 薬剤調剤情報 |
+| MedicationAdministration | JP_MedicationAdministration | 薬剤投与情報 |
+| Observation | JP_Observation_Common | 観察・検査情報 |
+| DiagnosticReport | JP_DiagnosticReport_Common | 診断レポート情報 |
+| Procedure | JP_Procedure | 処置情報 |
+| Immunization | JP_Immunization | 予防接種情報 |
+| Coverage | JP_Coverage | 保険・公費情報 |
+| Specimen | JP_Specimen_Common | 検体情報 |
+
+### 日本固有の拡張機能
+
+- **患者情報**: 人種情報、カナ名表記
+- **組織情報**: 都道府県番号、保険医療機関番号
+- **保険情報**: 保険証記号・番号・枝番
+- **薬剤情報**: 成分情報、投与方法詳細
+- **病名情報**: 転帰、修飾語
+- **検査情報**: 心電図、内視鏡検査の詳細分類
+
+### JP Core固有の検索パラメータ
+
+- `jp-kana-sort`: 患者のカナ名ソート
+- `prefecture-no`: 組織の都道府県番号検索
+- `insurance-organization-no`: 保険医療機関番号検索
+- `insured-person-symbol`: 保険証記号検索
+- `insured-person-number`: 保険証番号検索
+- `insured-person-sub-number`: 保険証枝番検索
+- `medication-start`: 薬剤処方開始日検索
+
+## 🚀 クイックスタート
+
+### 前提条件
+
+- Node.js 18-24
+- AWS CLI設定済み
+- AWS CDK v2
+
+### セットアップ
+
+```bash
+# リポジトリのクローン
+git clone https://github.com/hiroykub/fhir-works-on-aws.git
+cd fhir-works-on-aws
+
+# Node.js バージョン設定
+nvm use
+
+# 依存関係のインストール
+rush install
+
+# ビルド
+rush build
+
+# デプロイ（ap-northeast-1リージョン）
+cd solutions/deployment
+rushx deploy
+```
+
+### JP Core リソースのテスト
+
+```bash
+# JP Core患者データの作成例
+curl -X POST "https://YOUR-API-ENDPOINT/Patient" \
+  -H "Content-Type: application/fhir+json" \
+  -d @jp-core-integration/sample-jp-patient.json
+
+# カナ名でのソート検索
+curl "https://YOUR-API-ENDPOINT/Patient?_sort=jp-kana-sort"
+
+# 都道府県番号での組織検索
+curl "https://YOUR-API-ENDPOINT/Organization?prefecture-no=13"
+```
+
+## 📚 ドキュメント
+
+### JP Core統合関連
+- [JP Core統合ガイド](./JP-CORE-INTEGRATION.md) - 詳細な実装ガイド
+- [JP Core統合サマリー](./jp-core-integration/INTEGRATION_SUMMARY.md) - 統合概要
+- [JP Core変更履歴](./CHANGELOG-JP-CORE.md) - バージョン履歴
+- [セットアップガイド](./README-SETUP.md) - 環境構築手順
+
+### 公式ドキュメント
+- [JP Core FHIR Implementation Guide](https://jpfhir.jp/fhir/core/1.2.0/) - 公式仕様
+- [日本医療情報学会FHIR研究会](http://jpfhir.jp/) - 策定組織
+
+### オリジナルFHIR Works on AWS
+- [FWoA Implementation Guide](./FHIR%20Works%20on%20AWS%20Implementation%20Guide%20-%2024-MAR-2023%20-%20v6.0.0.pdf)
+- [deployment](./solutions/deployment/README.md)
+- [smart-deployment](./solutions/smart-deployment/README.md)
+- [authz-rbac](./fwoa-core/authz-rbac/README.md)
+- [authz-smart](./fwoa-core/authz-smart/README.md)
+- [interface](./fwoa-core/interface/README.md)
+- [persistence-ddb](./fwoa-core/persistence-ddb/README.md)
+- [routing](./fwoa-core/routing/README.md)
+- [search-es](./fwoa-core/search-es/README.md)
+
+## 🔧 開発・カスタマイズ
+
+### JP Core設定ファイル
+
+- `jp-core-integration/jp-core-config.ts`: JP Coreプロファイル設定
+- `jp-core-integration/jp-core-loader.ts`: リソース動的ローダー
+- `solutions/deployment/src/jp-core-config.ts`: デプロイメント設定
+
+### サンプルデータ
+
+- `jp-core-integration/sample-jp-patient.json`: JP Core患者サンプル
+- `jp-core-integration/sample-jp-organization.json`: JP Core組織サンプル
+
+## ⚠️ 重要な注意事項
+
+1. **FHIR Works on AWS EOL**: オリジナルのFHIR Works on AWSは2024年1月31日にEnd of Lifeを迎えています
+2. **本統合版の位置づけ**: これは非公式の統合版であり、学習・研究目的での使用を想定しています
+3. **本番環境での使用**: 本番環境では[AWS HealthLake](https://aws.amazon.com/healthlake/)の使用を推奨します
+4. **JP Core対応**: JP Core v1.2.0（FHIR R4.0.1ベース）に対応
+
+---
 
 FHIR Works on AWS is reaching end of life and will no longer be available starting on January 31, 2024 — the End of Life (EOL) date. Customers will be able to use FHIR Works on AWS until the EOL date, at which time the FHIR Works on AWS solution repository will be made read-only and archived for customers.
 
