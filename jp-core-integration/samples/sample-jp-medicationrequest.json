@@ -1,0 +1,16 @@
+{
+  "resourceType": "MedicationRequest",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRequest"
+    ]
+  },
+  "id": "jp-jp-medicationrequest-example-001",
+  "status": "active",
+  "subject": {
+    "reference": "Patient/jp-patient-example-001"
+  },
+  "medicationReference": {
+    "reference": "Medication/jp-medication-example-001"
+  }
+}

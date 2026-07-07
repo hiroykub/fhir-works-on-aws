@@ -1,0 +1,9 @@
+{
+  "resourceType": "ResearchSubject",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ResearchSubject"
+    ]
+  },
+  "id": "jp-jp-researchsubject-example-001"
+}

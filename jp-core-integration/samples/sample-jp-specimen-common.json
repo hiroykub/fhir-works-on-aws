@@ -1,0 +1,9 @@
+{
+  "resourceType": "Specimen",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Specimen_Common"
+    ]
+  },
+  "id": "jp-jp-specimen-common-example-001"
+}

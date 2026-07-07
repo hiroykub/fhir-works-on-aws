@@ -1,0 +1,17 @@
+{
+  "resourceType": "Organization",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Organization"
+    ]
+  },
+  "id": "jp-jp-organization-example-001",
+  "active": true,
+  "name": "東京総合病院",
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "03-1234-5678"
+    }
+  ]
+}

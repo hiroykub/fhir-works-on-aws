@@ -1,0 +1,9 @@
+{
+  "resourceType": "Practitioner",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Practitioner"
+    ]
+  },
+  "id": "jp-jp-practitioner-example-001"
+}

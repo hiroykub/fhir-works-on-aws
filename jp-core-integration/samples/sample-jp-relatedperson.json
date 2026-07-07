@@ -1,0 +1,9 @@
+{
+  "resourceType": "RelatedPerson",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_RelatedPerson"
+    ]
+  },
+  "id": "jp-jp-relatedperson-example-001"
+}

@@ -1,0 +1,9 @@
+{
+  "resourceType": "DocumentReference",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DocumentReference"
+    ]
+  },
+  "id": "jp-jp-documentreference-example-001"
+}

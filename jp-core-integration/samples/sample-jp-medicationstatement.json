@@ -1,0 +1,9 @@
+{
+  "resourceType": "MedicationStatement",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationStatement"
+    ]
+  },
+  "id": "jp-jp-medicationstatement-example-001"
+}

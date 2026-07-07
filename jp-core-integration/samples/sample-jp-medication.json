@@ -1,0 +1,9 @@
+{
+  "resourceType": "Medication",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Medication"
+    ]
+  },
+  "id": "jp-jp-medication-example-001"
+}

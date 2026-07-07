@@ -1,0 +1,13 @@
+{
+  "resourceType": "AllergyIntolerance",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_AllergyIntolerance"
+    ]
+  },
+  "id": "jp-jp-allergyintolerance-example-001",
+  "status": "active",
+  "subject": {
+    "reference": "Patient/jp-patient-example-001"
+  }
+}

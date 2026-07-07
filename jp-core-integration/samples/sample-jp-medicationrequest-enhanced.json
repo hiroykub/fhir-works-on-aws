@@ -1,0 +1,87 @@
+{
+  "resourceType": "MedicationRequest",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRequest"
+    ]
+  },
+  "id": "jp-medicationrequest-example-enhanced",
+  "status": "active",
+  "intent": "order",
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "urn:oid:1.2.392.200119.4.403.1",
+        "code": "103835401",
+        "display": "ムコダイン錠２５０ｍｇ"
+      },
+      {
+        "system": "http://jpfhir.jp/fhir/core/CodeSystem/JP_MedicationCode_YJ",
+        "code": "2233002F1280",
+        "display": "ムコダイン錠２５０ｍｇ"
+      }
+    ],
+    "text": "ムコダイン錠２５０ｍｇ"
+  },
+  "subject": {
+    "reference": "Patient/jp-patient-example-enhanced"
+  },
+  "authoredOn": "2023-12-01T10:00:00+09:00",
+  "requester": {
+    "reference": "Practitioner/jp-practitioner-example-001"
+  },
+  "dosageInstruction": [
+    {
+      "text": "１日３回　毎食後　７日分",
+      "timing": {
+        "repeat": {
+          "frequency": 3,
+          "period": 1,
+          "periodUnit": "d"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "urn:oid:1.2.392.200250.2.2.20.20",
+              "code": "1013044400000000",
+              "display": "内服・経口・１日３回毎食後"
+            }
+          ]
+        }
+      },
+      "route": {
+        "coding": [
+          {
+            "system": "http://jpfhir.jp/fhir/core/CodeSystem/route-codes",
+            "code": "PO",
+            "display": "口から"
+          }
+        ]
+      },
+      "doseAndRate": [
+        {
+          "doseQuantity": {
+            "value": 1,
+            "unit": "錠",
+            "system": "urn:oid:1.2.392.100495.20.2.101",
+            "code": "TAB"
+          }
+        }
+      ]
+    }
+  ],
+  "dispenseRequest": {
+    "quantity": {
+      "value": 21,
+      "unit": "錠",
+      "system": "urn:oid:1.2.392.100495.20.2.101",
+      "code": "TAB"
+    },
+    "expectedSupplyDuration": {
+      "value": 7,
+      "unit": "日",
+      "system": "http://unitsofmeasure.org",
+      "code": "d"
+    }
+  }
+}

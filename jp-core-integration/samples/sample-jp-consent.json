@@ -1,0 +1,9 @@
+{
+  "resourceType": "Consent",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Consent"
+    ]
+  },
+  "id": "jp-jp-consent-example-001"
+}

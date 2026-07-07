@@ -1,0 +1,9 @@
+{
+  "resourceType": "FamilyMemberHistory",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_FamilyMemberHistory"
+    ]
+  },
+  "id": "jp-jp-familymemberhistory-example-001"
+}

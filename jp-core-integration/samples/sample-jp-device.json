@@ -1,0 +1,9 @@
+{
+  "resourceType": "Device",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Device"
+    ]
+  },
+  "id": "jp-jp-device-example-001"
+}

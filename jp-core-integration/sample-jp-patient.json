@@ -12,26 +12,40 @@
   ],
   "name": [
     {
-      "use": "official",
-      "family": "田中",
-      "given": ["太郎"],
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation",
           "valueCode": "IDE"
         }
-      ]
+      ],
+      "use": "official",
+      "text": "田中 太郎",
+      "family": "田中",
+      "given": ["太郎"]
     },
     {
-      "use": "usual",
-      "family": "タナカ",
-      "given": ["タロウ"],
       "extension": [
         {
           "url": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation",
           "valueCode": "SYL"
         }
-      ]
+      ],
+      "use": "usual",
+      "text": "タナカ タロウ",
+      "family": "タナカ",
+      "given": ["タロウ"]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation",
+          "valueCode": "ABC"
+        }
+      ],
+      "use": "usual",
+      "text": "Tanaka Taro",
+      "family": "Tanaka",
+      "given": ["Taro"]
     }
   ],
   "telecom": [
@@ -41,9 +55,29 @@
       "use": "home"
     },
     {
+      "system": "phone",
+      "value": "090-9876-5432",
+      "use": "mobile"
+    },
+    {
+      "system": "phone",
+      "value": "03-5555-6666",
+      "use": "work"
+    },
+    {
+      "system": "fax",
+      "value": "03-1234-5679",
+      "use": "home"
+    },
+    {
       "system": "email",
       "value": "tanaka.taro@example.jp",
       "use": "home"
+    },
+    {
+      "system": "email",
+      "value": "t.tanaka@company.co.jp",
+      "use": "work"
     }
   ],
   "gender": "male",

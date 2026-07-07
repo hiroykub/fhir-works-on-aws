@@ -1,0 +1,9 @@
+{
+  "resourceType": "Binary",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Binary"
+    ]
+  },
+  "id": "jp-jp-binary-example-001"
+}

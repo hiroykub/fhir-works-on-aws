@@ -1,0 +1,9 @@
+{
+  "resourceType": "ResearchStudy",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ResearchStudy"
+    ]
+  },
+  "id": "jp-jp-researchstudy-example-001"
+}

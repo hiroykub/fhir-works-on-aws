@@ -1,0 +1,13 @@
+{
+  "resourceType": "Condition",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Condition"
+    ]
+  },
+  "id": "jp-jp-condition-example-001",
+  "status": "active",
+  "subject": {
+    "reference": "Patient/jp-patient-example-001"
+  }
+}

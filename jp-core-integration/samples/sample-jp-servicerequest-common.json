@@ -1,0 +1,9 @@
+{
+  "resourceType": "ServiceRequest",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ServiceRequest_Common"
+    ]
+  },
+  "id": "jp-jp-servicerequest-common-example-001"
+}

@@ -1,0 +1,9 @@
+{
+  "resourceType": "Media",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Media_Endoscopy"
+    ]
+  },
+  "id": "jp-jp-media-endoscopy-example-001"
+}

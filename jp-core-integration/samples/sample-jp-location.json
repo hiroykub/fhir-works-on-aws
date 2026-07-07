@@ -1,0 +1,9 @@
+{
+  "resourceType": "Location",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Location"
+    ]
+  },
+  "id": "jp-jp-location-example-001"
+}

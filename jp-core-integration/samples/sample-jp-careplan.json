@@ -1,0 +1,9 @@
+{
+  "resourceType": "CarePlan",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_CarePlan"
+    ]
+  },
+  "id": "jp-jp-careplan-example-001"
+}

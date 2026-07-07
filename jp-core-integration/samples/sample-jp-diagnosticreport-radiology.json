@@ -1,0 +1,23 @@
+{
+  "resourceType": "DiagnosticReport",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Radiology"
+    ]
+  },
+  "id": "jp-jp-diagnosticreport-radiology-example-001",
+  "status": "final",
+  "subject": {
+    "reference": "Patient/jp-patient-example-001"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "11502-2",
+        "display": "Laboratory report"
+      }
+    ],
+    "text": "検査レポート"
+  }
+}

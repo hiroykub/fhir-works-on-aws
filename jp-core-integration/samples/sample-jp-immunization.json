@@ -1,0 +1,10 @@
+{
+  "resourceType": "Immunization",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Immunization"
+    ]
+  },
+  "id": "jp-jp-immunization-example-001",
+  "status": "completed"
+}

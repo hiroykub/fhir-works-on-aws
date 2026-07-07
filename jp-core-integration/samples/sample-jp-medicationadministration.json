@@ -1,0 +1,16 @@
+{
+  "resourceType": "MedicationAdministration",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationAdministration"
+    ]
+  },
+  "id": "jp-jp-medicationadministration-example-001",
+  "status": "completed",
+  "subject": {
+    "reference": "Patient/jp-patient-example-001"
+  },
+  "medicationReference": {
+    "reference": "Medication/jp-medication-example-001"
+  }
+}

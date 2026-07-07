@@ -1,0 +1,9 @@
+{
+  "resourceType": "Coverage",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Coverage"
+    ]
+  },
+  "id": "jp-jp-coverage-example-001"
+}

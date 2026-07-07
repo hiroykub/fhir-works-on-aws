@@ -1,0 +1,96 @@
+{
+  "resourceType": "Observation",
+  "meta": {
+    "profile": ["http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_LabResult"]
+  },
+  "id": "jp-observation-liver-example-001",
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "1742-6",
+        "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+      },
+      {
+        "system": "urn:oid:1.2.392.200119.4.504",
+        "code": "3B035000002327101",
+        "display": "アラニンアミノトランスフェラーゼ"
+      },
+      {
+        "system": "http://medis.or.jp/CodeSystem/master-JLAC11",
+        "code": "3B035",
+        "display": "ALT（GPT）"
+      }
+    ],
+    "text": "ALT（GPT）"
+  },
+  "subject": {
+    "reference": "Patient/jp-patient-example-001"
+  },
+  "effectiveDateTime": "2023-12-01T08:30:00+09:00",
+  "valueQuantity": {
+    "value": 25,
+    "unit": "U/L",
+    "system": "http://unitsofmeasure.org",
+    "code": "U/L"
+  },
+  "performer": [
+    {
+      "reference": "Organization/jp-organization-example-001"
+    }
+  ],
+  "referenceRange": [
+    {
+      "low": {
+        "value": 8,
+        "unit": "U/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "U/L"
+      },
+      "high": {
+        "value": 42,
+        "unit": "U/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "U/L"
+      },
+      "text": "基準値: 8-42 U/L"
+    }
+  ],
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "N",
+          "display": "Normal"
+        }
+      ],
+      "text": "正常"
+    }
+  ],
+  "method": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "258026004",
+        "display": "Enzymatic method"
+      }
+    ],
+    "text": "JSCC標準化対応法"
+  },
+  "specimen": {
+    "reference": "Specimen/jp-specimen-serum-001"
+  }
+}

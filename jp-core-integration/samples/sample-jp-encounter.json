@@ -1,0 +1,10 @@
+{
+  "resourceType": "Encounter",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Encounter"
+    ]
+  },
+  "id": "jp-jp-encounter-example-001",
+  "status": "finished"
+}

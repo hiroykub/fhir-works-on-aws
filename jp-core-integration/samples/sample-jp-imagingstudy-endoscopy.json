@@ -1,0 +1,9 @@
+{
+  "resourceType": "ImagingStudy",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ImagingStudy_Endoscopy"
+    ]
+  },
+  "id": "jp-jp-imagingstudy-endoscopy-example-001"
+}

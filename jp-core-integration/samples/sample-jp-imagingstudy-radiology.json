@@ -1,0 +1,9 @@
+{
+  "resourceType": "ImagingStudy",
+  "meta": {
+    "profile": [
+      "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ImagingStudy_Radiology"
+    ]
+  },
+  "id": "jp-jp-imagingstudy-radiology-example-001"
+}
